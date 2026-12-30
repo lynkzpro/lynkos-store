@@ -1,0 +1,6 @@
+*.md
+*.apk
+*.apk.idsig
+*.tmp
+Thumbs.db
+.DS_Store
